@@ -11,6 +11,9 @@ href="https://www.linkedin.com/in/kimberly-mercer-527a796/">Data Analyst</a>
 
 - <b>📜Beginner to Intermediate SQL Boot Camp</b>
   - [Demonstrated competency in beginner to intermediate SQL skills](https://www.linkedin.com/in/kimberly-mercer-527a796/)
+ 
+  - <b>📜Advance SQL Boot Camp</b>
+  - [Demonstrated competency in beginner to intermediate SQL skills](https://www.linkedin.com/in/kimberly-mercer-527a796/)
 
 
 <h2>📱Connect with me:</h2>
