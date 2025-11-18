@@ -1,5 +1,6 @@
 <h1>Hi, I'm Kimberly Mercer! <br/><a 
-href="https://www.linkedin.com/in/kimberly-mercer-527a796/">Data Analyst</a>
+href="https://www.linkedin.com/in/kimberly-mercer-527a796/">Data Analyst</a>, <a
+href=>Scrum Master</a> 
 </h1>
 
 <h2>📊Data Analytics Projects:</h2>
