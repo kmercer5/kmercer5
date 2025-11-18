@@ -6,6 +6,9 @@ href="https://www.linkedin.com/in/kimberly-mercer-527a796/">Data Analyst</a>
 
 - <b>💾SQL Project</b>
   - [Demonstrating SQL Techniques](COPY AND PASTE YOUR GITHUB PROJECT URL LINK HERE)
+ 
+- <b>💾Advance SQL Project</b>
+  - [Demonstrating SQL Techniques](COPY AND PASTE YOUR GITHUB PROJECT URL LINK HERE)
 
 <h2>📚Certifications:</h2>
 
